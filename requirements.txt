@@ -1,0 +1,11 @@
+# Lainj Bulk Photo Cropper — runtime dependencies
+# Install with:  pip install -r requirements.txt
+
+PySide6>=6.6
+opencv-python>=4.9
+numpy>=1.26
+reportlab>=4.0
+mediapipe>=0.10        # optional at runtime, but needed to import engine.detection/background
+                         # without errors on the MediaPipe code paths; the app still runs and
+                         # falls back to Haar/GrabCut if the .task model files aren't downloaded
+pyinstaller>=6.3        # only needed to build the .exe / .app, not to run the app itself
